@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Join Us - Computer Engineering Club</title>
+        <style>
+             body{
+               font-family: Arial, Helvetica, sans-serif;
+               font-size: 16px;
+               font-weight: normal;
+               font-style: normal;
+               color: black;
+               background-color: whitesmoke;
+            }
+            header{ 
+                text-align: center; 
+            }
+           header h1{
+              font-size: xx-large;
+              font-weight:bold;
+              font-style:normal;
+              margin-bottom: 10px;
+            }
+         header p{
+             font-style: italic;
+             font-size: small;
+             color: darkred;
+            }
+             nav ul{
+               text-align: center;
+               list-style: none;
+               padding: 0;
+            }
+            nav ul li{
+               display: inline-block;
+               margin: 0 10px;
+            }
+            input[type="text"],
+            input[type="email"],
+            select,
+            textarea{
+               width: 50%;
+               padding: 10px;
+               margin-bottom: 12px;
+               border: 1px solid gray;
+               border-radius: 8px;
+               box-shadow: 2px 4px 8px lightgray;
+               font-family: Arial, Helvetica, sans-serif;
+               font-size: 15px;
+            }
+            input[type="submit"]{
+               background: linear-gradient(to right, rgb(48, 3, 248), rgb(76, 47, 82)); 
+               color: white;
+               padding: 10px 20px;
+               border: none;
+               border-radius: 8px;
+               box-shadow: 2px 4px 8px gray;
+               font-size: 16px;
+               font-weight:bold;
+               cursor: pointer;
+            }
+            input[type="submit"]:hover{
+               background-color: rgb(48, 3, 248);
+            }
+             footer{
+            background-color:rgb(210, 214, 214);
+            font-style: italic;
+         }
+         h2{
+            color: rgb(45, 2, 73);
+         }
+        h3{
+            color: rgb(76, 47, 82);
+
+         }
+
+ 
+        </style>
+    </head>
+    <body>
+ <header>
+
+  <h1> Computer Engineering Club</h1>
+    <p> Welcome to the Computer Engineering Club <br> Innovate, Code, Build Together </p>
+
+<nav>
+<ul>
+    <li><a href="index.html" >Home</a></li>
+    <li><a href="about.html" >About</a></li>
+    <li><a href="events.html" >Events</a></li>
+    <li><a href="join.html" >Join Us</a></li>
+</ul>
+</nav>
+</header>
+<main>
+    <section>
+    <form>
+      
+        <h2> Membership & Contact</h2>
+          <label for="fullname">
+          Enter full name <br> <input type="text" id="fullname" name="fullname" required>
+           </label>
+           <br>
+           <label for="email">
+            Enter email<br><input type="email" id="email" name="email" placeholder="Marahzead@gmail.com" required> 
+           </label>
+            <br>
+            <label for="Student_ID">
+            Enter Student ID<br> <input type="text" id="Student_ID" name="Student_ID" placeholder="20232307" required>
+            </label>
+           <br>
+           <h3>Academic Year</h3>
+         <label for="year"><select name="year" id="year" >
+            <option value="first year">First year</option>
+            <option value="second year">Second year</option>
+            <option value="third year">Third year</option>
+            <option value="fourth year">Fourth year</option>
+            <option value="fifth year">Fifth year</option>
+         </select>
+         </label>
+         <br>
+         <h3>Areas of Interest</h3>
+         <label for="interest">
+         <textarea name="interests" id="interest" rows="10" cols="50" placeholder="Enter your interests"></textarea>
+         </label>
+         <br>
+         <label>
+         <input type="submit" value="Submit">
+         </label>
+          </form> 
+     </section>
+     <section>
+      <h3>Club Contact & Office Location</h3>
+      <p><strong>Email:</strong><br><a href="mailto:ce.club@alazhar.edu.ps"> ce.club@alazhar.edu.ps</a></p>
+      <p><strong>Office Location:</strong> <br>Student Activities Room (Room 204), Second Floor, Faculty of 
+        Engineering and Information Technology, Al-Azhar University – Gaza</p>
+
+    </section>
+
+  
+
+</main>
+<footer>
+    <small>&copy; 2026 Computer Engineering Club | Designed by Marah Zead Al Wally. All Rights Reserved.</small>
+</footer>
+    </body>
+</html>
